@@ -65,7 +65,7 @@ Since Apr 2024, I’ve shipped multiple projects while leveling up fast and stay
 ## 📌 Focus areas
 
 - Smart contracts: staking/rewards, presales, NFTs with royalties, governance/voting  
-- dApp UIs: real‑time updates, great connect UX, clean design  
+- DApp UIs: real‑time updates, great connect UX, clean design  
 - Integrations: IPFS metadata, DEX/presale mechanics (planning and implementation)
 
 ---
@@ -81,5 +81,5 @@ Since Apr 2024, I’ve shipped multiple projects while leveling up fast and stay
 ## ✅ Open to
 
 - Blockchain Developer / Web3 Frontend roles  
-- Freelance dApp builds (staking, presales, NFTs, voting/governance)  
+- Freelance DApp builds (staking, presales, NFTs, voting/governance)  
 - Collaborations on useful open‑source Web3 tooling
