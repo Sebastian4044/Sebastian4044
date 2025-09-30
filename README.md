@@ -18,7 +18,7 @@ Web3 Full‑Stack • Solidity • Ethers v6 • Vite • MetaMask
 
 ## About me
 
-- I build end‑to‑end dApps — Solidity smart contracts plus clean, event‑driven frontends (Vite + ethers v6 + MetaMask).
+- I build end‑to‑end DApps — Solidity smart contracts plus clean, event‑driven frontends (Vite + ethers v6 + MetaMask).
 - Comfortable with ERC‑20 (staking/rewards, presales), ERC‑721 (URIStorage), ERC‑2981 (royalties), and governance/voting.
 - I care about great wallet UX (connect that always pops, network guard), clear errors, and production‑friendly guardrails.
 
